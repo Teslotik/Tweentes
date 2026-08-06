@@ -1,0 +1,30 @@
+BasedOnStyle: LLVM
+IndentWidth: 4
+ColumnLimit: 100
+# Prohibit tabs - in different code editors thay look defferently
+UseTab: Never
+# Braces at the same line - to shorter the code
+BreakBeforeBraces: Attach
+# public, private, protected
+AccessModifierOffset: -4
+# Prohibit `include` sort (glad must be before glfw)
+SortIncludes: false
+# Make case statement righter than switch
+IndentCaseLabels: true
+# Prohibit single line multiple statements (if, while) - to easy debug
+AllowShortIfStatementsOnASingleLine: false
+AllowShortLoopsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: None
+AllowShortEnumsOnASingleLine: false
+# Padding in defines in nested `ifs` - easier to read
+IndentPPDirectives: AfterHash
+# Beautiful shift args and parameters onto the new line - to improve readability
+BinPackArguments: false
+BinPackParameters: false
+AlignAfterOpenBracket: BlockIndent
+# Make parameters break instead of shifting assign operator - to improve readability
+PenaltyBreakAssignment: 1000
+# PenaltyBreakBeforeFunctionCall: 0
+PenaltyBreakBeforeFirstCallParameter: 0
+# Shift template onto the new line - templates ususally have a long definition
+BreakTemplateDeclarations: true

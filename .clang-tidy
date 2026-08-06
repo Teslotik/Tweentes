@@ -1,0 +1,13 @@
+Checks: >
+  # bugprone-*,
+  clang-analyzer-*,
+  # clang-analyzer-core.*
+  # performance-*,
+  portability-*,
+
+  cppcoreguidelines-pro-type-member-init,
+  clang-analyzer-optin.cplusplus.UninitializedObject,
+
+  -portability-avoid-pragma-once
+WarningsAsErrors: 'portability-*'
+HeaderFilterRegex: 'cpp/.*'
