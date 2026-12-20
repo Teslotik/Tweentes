@@ -30,6 +30,24 @@ void floatExample() {
     }
 }
 
+void arrayExample() {
+    tweentes::ArrayNumberTransition<float, 3> arrayNumberTransition{
+        {0.0f, 1.0f, 10.0f}, {300.0f, 300.0f, 300.0f}
+    };
+    arrayNumberTransition.duration = 10;
+    arrayNumberTransition.start = 0;
+    arrayNumberTransition.end = 10;
+
+    for (int32_t i{0}; i < 11; ++i) {
+        arrayNumberTransition.setFrame(i);
+        std::cout << "arrayNumberTransition: {"             //
+                  << arrayNumberTransition.value[0] << ", " //
+                  << arrayNumberTransition.value[1] << ", " //
+                  << arrayNumberTransition.value[2] << "}"  //
+                  << std::endl;                             //
+    }
+}
+
 void stringExample() {
     std::cout << "--- Steave -> Alex" << std::endl;
 
@@ -110,6 +128,8 @@ int main(int arc, char *argv[]) {
     intExample();
     std::cout << "--------------------" << std::endl;
     floatExample();
+    std::cout << "--------------------" << std::endl;
+    arrayExample();
     std::cout << "--------------------" << std::endl;
     stringExample();
     std::cout << "--------------------" << std::endl;
