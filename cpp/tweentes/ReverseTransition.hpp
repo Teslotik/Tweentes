@@ -11,6 +11,7 @@ public:
     BaseTransition *transition{};
 
 public:
+    ReverseTransition() = default;
     explicit ReverseTransition(BaseTransition *transition);
 
 public:

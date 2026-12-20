@@ -31,6 +31,8 @@ public:
     T *value{};
 
 public:
+    StateTransition() = default;
+
     StateTransition(std::vector<T> &states) : states{states} {
     }
 

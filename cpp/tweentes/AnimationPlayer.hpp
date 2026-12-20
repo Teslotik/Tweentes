@@ -12,6 +12,7 @@ public:
     double elapsed{};
 
 public:
+    AnimationPlayer() = default;
     AnimationPlayer(BaseTransition *transition);
 
 public:

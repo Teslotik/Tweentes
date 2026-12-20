@@ -21,6 +21,7 @@ public:
     T value{};
 
 public:
+    NumberTransition() = default;
     NumberTransition(T from, T to) : from{from}, to{to} {
     }
 
@@ -57,6 +58,7 @@ public:
     std::array<T, S> value{};
 
 public:
+    ArrayNumberTransition() = default;
     ArrayNumberTransition(std::array<T, S> from, std::array<T, S> to) : from{from}, to{to} {
     }
 
@@ -94,6 +96,7 @@ public:
     std::string value{};
 
 public:
+    StringTransition() = default;
     StringTransition(std::string from, std::string to);
 
 public:
