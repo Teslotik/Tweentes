@@ -2,9 +2,9 @@
 #include <string>
 #include <stdint.h>
 
-#include "PropertyTransition.hpp"
-#include "StateTransition.hpp"
-#include "ReverseTransition.hpp"
+#include <tweentes/PropertyTransition.hpp>
+#include <tweentes/StateTransition.hpp>
+#include <tweentes/ReverseTransition.hpp>
 
 void intExample() {
     tweentes::NumberTransition<int> intTransition{0, 10};
