@@ -8,8 +8,9 @@ add_library(${PROJECT_NAME})
 
 target_sources(${PROJECT_NAME}
     PRIVATE
-        cpp/tweentes/easing.cpp
+        cpp/tweentes/AnimationPlayer.cpp
         cpp/tweentes/BaseTransition.cpp
+        cpp/tweentes/easing.cpp
         cpp/tweentes/PropertyTransition.cpp
         cpp/tweentes/ReverseTransition.cpp
 )

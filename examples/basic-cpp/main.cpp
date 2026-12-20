@@ -2,6 +2,7 @@
 #include <string>
 #include <stdint.h>
 
+#include <tweentes/AnimationPlayer.hpp>
 #include <tweentes/PropertyTransition.hpp>
 #include <tweentes/StateTransition.hpp>
 #include <tweentes/ReverseTransition.hpp>
@@ -122,6 +123,44 @@ void reverseExample() {
     }
 }
 
+void amimationPlayerExample() {
+    tweentes::NumberTransition<float> floatTransition{0, 5.5};
+    floatTransition.duration = 10;
+    floatTransition.start = 0;
+    floatTransition.end = 10;
+
+    tweentes::AnimationPlayer animationPlayer{&floatTransition};
+
+    animationPlayer.play();
+    animationPlayer.autoPause = true;
+
+    for (int32_t i{0}; i < 15; ++i) {
+        animationPlayer.update(1.0);
+
+        std::cout << "animationPlayer: " << floatTransition.value << std::endl;
+
+        if (!animationPlayer.isPlaying) {
+            break;
+        }
+    }
+
+    std::cout << "=====" << std::endl;
+
+    animationPlayer.stop();
+    animationPlayer.play();
+    animationPlayer.autoPause = false;
+
+    for (int32_t i{0}; i < 15; ++i) {
+        animationPlayer.update(1.0);
+
+        std::cout << "animationPlayer: " << floatTransition.value << std::endl;
+
+        if (!animationPlayer.isPlaying) {
+            break;
+        }
+    }
+}
+
 int main(int arc, char *argv[]) {
     std::cout << "Hello from basic-cpp!" << std::endl;
 
@@ -136,6 +175,8 @@ int main(int arc, char *argv[]) {
     stateExample();
     std::cout << "--------------------" << std::endl;
     reverseExample();
+    std::cout << "--------------------" << std::endl;
+    amimationPlayerExample();
 
     return EXIT_SUCCESS;
 }
